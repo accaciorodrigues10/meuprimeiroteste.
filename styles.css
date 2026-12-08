@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+header {
+    background: linear-gradient(to right, #150E0C 0%, #241613 40%, #3b2722);
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #241412;
+    height: auto;
+    padding: 20px;
+}
+
+nav a {
+    font-size: 16px;
+    font-family: Monsterrat, sans-serif;
+    color: white;
+    text-decoration: none;
+}
+
+header img {
+    height: 80px;
+}
+
+.menu-icon {
+    display: none;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    nav {
+        display: none;
+    }
+
+    menu-icon {
+        display: block;
+    }
+}
+
+.hero {
+    
+    max-width: 1200px;
+    margin: 48px;
+    display: flex;
+    background: linear-gradient(to right, #150E0C 0%, #241613 40%, #3b2722)
+    
+    
+}
+
+.hero h1 {
+    color: #eed382;
+    font-family: Monsterrat, sans-serif;
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    margin: 0 0 28px 0;
+    font-size: 3.25rem;
+}
+
+.hero p {
+    font-family: 'Montserrat', sans-serif;
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+
+}
+
+.hero-image img {
+    height: 400px;
+    padding: 48px;
+}
+
+main {
+align-self: center;
+place-items: center;
+background: linear-gradient(to right, #150E0C 0%, #241613 40%, #3b2722)
+    
+}
+
+.hero-conteudo {
+    padding: 48px;
+    
+}
+
+.unidades-conteudo {
+    background-color: wheat;
+}
